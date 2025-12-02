@@ -197,10 +197,15 @@ const TrafficSafetySim = () => {
     <div className="flex flex-col items-center justify-center min-h-screen bg-slate-100 p-4 font-sans select-none">
       
       {/* Header */}
-      <div className="w-full max-w-md bg-white rounded-xl shadow-lg p-4 mb-6 flex justify-between items-center">
-        <h1 className="text-xl font-bold text-slate-800">🚦 안전 교육 시뮬레이션</h1>
-        <div className="bg-blue-100 px-4 py-2 rounded-full text-blue-800 font-bold">
-          점수: {score}
+      <div className="w-full max-w-md bg-white rounded-xl shadow-lg p-4 mb-6 flex flex-col justify-center items-center relative">
+        <div className="flex justify-between items-center w-full">
+          <h1 className="text-xl font-bold text-slate-800">🚦 안전 교육 시뮬레이션</h1>
+          <div className="bg-blue-100 px-4 py-2 rounded-full text-blue-800 font-bold">
+            점수: {score}
+          </div>
+        </div>
+        <div className="w-full text-right mt-1">
+          <span className="text-xs text-slate-400 font-medium">제작자: 정명민</span>
         </div>
       </div>
 
